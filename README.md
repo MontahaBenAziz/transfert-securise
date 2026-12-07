@@ -5,10 +5,7 @@
 
 **Transfert sécurisé de fichiers via Wi-Fi avec AES-256-GCM**
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![React Native](https://img.shields.io/badge/React_Native-Expo-61DAFB?logo=react)
-![Security](https://img.shields.io/badge/Encryption-AES--256--GCM-success)
-![Network](https://img.shields.io/badge/Network-Wi--Fi-orange)
+
 
 </div>
 
